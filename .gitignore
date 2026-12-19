@@ -6,3 +6,4 @@ sbom.json
 zap_*.html
 ci-kubeconfig.yaml
 .jenkins-secrets/
+.idea/
